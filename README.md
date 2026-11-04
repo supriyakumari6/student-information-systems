@@ -7,5 +7,5 @@ A web-based **Student Information System**  project. It lets an institution stor
 - **Dashboard:** a quick overview of the system after login
 - **Student records:** add, view, update and delete student details
 - **Student profile:** a dedicated page showing one student's complete information
-- **Organized storage** of student data, including:
+- **Organized storage** of student data, including
   
