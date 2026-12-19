@@ -1,5 +1,5 @@
 # student-information-systems
-A web-based **Student Information System**  project. It lets an institution store, view and manage student records in one place, replacing scattered paper files and spreadsheets with an organized database.
+A web-based **Student Information System**  project. It lets an institution store, view and manage student records in one place, replacing scattered paper files and spreadsheets with an organized databaseS.
 
 ## Features
 
