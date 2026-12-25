@@ -3,7 +3,7 @@ A web-based **Student Information System**  project. It lets an institution stor
 
 ## Features
 
-- **Secure login:** only authorized users can access the system
+- **Secure login:** only authorized users can access the systems.
 - **Dashboard:** a quick overview of the system after login
 - **Student records:** add, view, update and delete student details
 - **Student profile:** a dedicated page showing one student's complete information
